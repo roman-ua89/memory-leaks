@@ -23,25 +23,6 @@ function App() {
                 <Route path="/leak5" element={<Leak5 />} />
             </Routes>
         </div>
-          {/*<a type="button"*/}
-          {/*        className="btn-blue">Default*/}
-          {/*</a>*/}
-          {/*<a type="button"*/}
-          {/*        className="btn-black">Dark*/}
-          {/*</a>*/}
-          {/*<a type="button"*/}
-          {/*        className="btn-green">Green*/}
-          {/*</a>*/}
-          {/*<a type="button"*/}
-          {/*        className="btn-red">Red*/}
-          {/*</a>*/}
-          {/*<a type="button"*/}
-          {/*        className="btn-yellow">Yellow*/}
-          {/*</a>*/}
-          {/*<a type="button"*/}
-          {/*        className="btn-purple">Purple*/}
-          {/*</a>*/}
-
       </>
   )
 }
